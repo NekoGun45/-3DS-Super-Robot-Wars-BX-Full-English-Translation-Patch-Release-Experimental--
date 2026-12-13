@@ -1,4 +1,4 @@
-SUPER ROBOT WARS BX - ENGLISH PATCH V0.9.3
+SUPER ROBOT WARS BX - ENGLISH PATCH V0.9.x
 Installation guide (xdelta patches: SRW_BX_EN_V0.9.3_xdelta.zip)
 ================================================================
 
@@ -7,7 +7,7 @@ from your own copy of the game.
 
 Title ID of Super Robot Wars BX: 0004000000127900
 
-Pre-patched bins: https://www.mediafire.com/file/pwe77ew8skeidqp/SRW_BX_EN_V0.9.41.zip/
+Pre-patched bins: https://www.mediafire.com/file/ypze9q43w4saa7s/SRW_BX_EN_V0.9.42.zip
 
 WHAT YOU NEED
 -------------
