@@ -1,5 +1,5 @@
 SUPER ROBOT WARS BX - ENGLISH PATCH V0.9.x
-Installation guide (xdelta patches: SRW_BX_EN_V0.9.3_xdelta.zip)
+Installation guide (xdelta patches: SRW_BX_EN_V0.9.X_xdelta.zip)
 ================================================================
 
 This package contains only patches. You apply them to files taken
