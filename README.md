@@ -7,6 +7,7 @@ from your own copy of the game.
 
 Title ID of Super Robot Wars BX: 0004000000127900
 
+Pre-patched bins: https://www.mediafire.com/file/pwe77ew8skeidqp/SRW_BX_EN_V0.9.41.zip/
 
 WHAT YOU NEED
 -------------
